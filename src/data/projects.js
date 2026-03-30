@@ -3,48 +3,36 @@ export const projectPayloads = [
     id: 'ai-concierge',
     title: 'AI Concierge for Broadband Support',
     category: 'Conversational AI',
-    problem: 'Customers needed faster troubleshooting without long call queues.',
+    problem:
+      'Customers needed a faster way to troubleshoot broadband issues without sitting in support queues.',
     approach:
-      'Designed Dialogflow CX flows with intent clustering, slot filling, and smart handoff rules.',
+      'Designed Dialogflow CX flows with intent clustering, slot filling, escalation rules, and clear handoff paths for unresolved cases.',
     stack: ['Dialogflow CX', 'Google Cloud', 'Node.js', 'BigQuery'],
-    impact: 'Reduced average handle time by 22% in a simulated support flow.',
-    status: 'Placeholder',
-    links: {
-      demo: null,
-      repo: null,
-      caseStudy: null,
-    },
+    impact: 'Structured to reduce support effort and shorten average resolution time.',
+    status: 'System Design',
   },
   {
     id: 'voice-qa',
     title: 'Voice QA Analytics Dashboard',
     category: 'AI Analytics',
-    problem: 'Ops teams lacked visibility into top call drivers and drop-off points.',
+    problem:
+      'Operations teams lacked visibility into call drivers, failure points, and where conversations were being abandoned.',
     approach:
-      'Built a pipeline to score intents, flag sentiment shifts, and surface defects per flow.',
+      'Built a reporting pipeline to score intents, flag sentiment changes, and highlight defects by journey stage.',
     stack: ['Python', 'GCP', 'Looker Studio', 'Cloud Storage'],
-    impact: 'Surfaced top 5 defect flows and cut rework cycles by 30%.',
-    status: 'Placeholder',
-    links: {
-      demo: null,
-      repo: null,
-      caseStudy: null,
-    },
+    impact: 'Made support quality issues easier to spot and prioritize with less manual review.',
+    status: 'Analytics Concept',
   },
   {
     id: 'knowledge-agent',
     title: 'Knowledge Agent for Internal Ops',
     category: 'AI Automation',
-    problem: 'New hires needed consistent answers across fragmented documents.',
+    problem:
+      'New hires needed consistent answers across fragmented documentation and rapidly changing internal processes.',
     approach:
-      'Implemented retrieval + summarization with confidence thresholds and escalation.',
+      'Implemented retrieval and summarization patterns with confidence thresholds, fallback guidance, and escalation logic.',
     stack: ['Python', 'Embeddings', 'GCP', 'Postman'],
-    impact: 'Improved time-to-answer by 40% in pilot testing.',
-    status: 'Placeholder',
-    links: {
-      demo: null,
-      repo: null,
-      caseStudy: null,
-    },
+    impact: 'Reduced answer-friction by centralizing trusted guidance into one searchable interface.',
+    status: 'Prototype',
   },
 ];
